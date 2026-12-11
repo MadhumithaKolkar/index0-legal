@@ -26,13 +26,23 @@
   }
   .brand {
     display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 36px;
+  }
+  .brand img {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+  }
+  .brand .wordmark {
+    display: flex;
     align-items: baseline;
     gap: 2px;
     font-family: "Courier New", monospace;
     font-weight: 700;
     font-size: 1.1em;
     letter-spacing: 0.02em;
-    margin-bottom: 36px;
   }
   .brand .index { color: var(--teal); }
   .brand .zero { color: var(--orange); }
@@ -78,7 +88,7 @@
 </style>
 </head>
 <body>
-<div class="brand"><span class="index">INDEX</span> <span class="zero">0</span></div>
+<div class="brand"><img src="icon.png" alt="INDEX 0"><span class="wordmark"><span class="index">INDEX</span> <span class="zero">0</span></span></div>
 
 <h1>Delete Your Account</h1>
 <p class="intro">If you created an account in the INDEX 0 app to sync your progress, you can request that your account and all associated data be permanently deleted.</p>
@@ -102,6 +112,6 @@
 <h2>Contact</h2>
 <p>Questions about this process can be sent to: <strong>creator@index-0.in</strong></p>
 
-<footer>INDEX 0 &mdash; a mobile learning companion for software engineers.</footer>
+<footer>INDEX 0, a mobile learning companion for software engineers.</footer>
 </body>
 </html>
